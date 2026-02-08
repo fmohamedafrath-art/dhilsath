@@ -1,0 +1,9 @@
+
+{
+  "name": "Digital Globe Printing",
+  "description": "A premium, responsive website for Digital Globe printing shop featuring diverse printing services from DTF and sublimation to digital and laser printing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
